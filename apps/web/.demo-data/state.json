@@ -1,0 +1,180 @@
+{
+  "selectedPatientId": "priya-shah",
+  "patients": [
+    {
+      "id": "priya-shah",
+      "name": "Priya Shah",
+      "age": 26,
+      "scenario": "sustained-decline",
+      "mood": "low",
+      "lastSync": "now"
+    },
+    {
+      "id": "aman-mehta",
+      "name": "Aman Mehta",
+      "age": 31,
+      "scenario": "work-stress",
+      "mood": "stressed",
+      "lastSync": "1 min ago"
+    },
+    {
+      "id": "riya-patel",
+      "name": "Riya Patel",
+      "age": 24,
+      "scenario": "balanced",
+      "mood": "calm",
+      "lastSync": "2 min ago"
+    },
+    {
+      "id": "kabir-shah",
+      "name": "Kabir Shah",
+      "age": 35,
+      "scenario": "poor-sleep",
+      "mood": "neutral",
+      "lastSync": "4 min ago"
+    }
+  ],
+  "baselines": {
+    "priya-shah": {
+      "restingHeartRate": 68,
+      "hrv": 58,
+      "sleepHours": 7.4,
+      "activitySteps": 7600
+    },
+    "aman-mehta": {
+      "restingHeartRate": 68,
+      "hrv": 58,
+      "sleepHours": 7.4,
+      "activitySteps": 7600
+    },
+    "riya-patel": {
+      "restingHeartRate": 68,
+      "hrv": 58,
+      "sleepHours": 7.4,
+      "activitySteps": 7600
+    },
+    "kabir-shah": {
+      "restingHeartRate": 68,
+      "hrv": 58,
+      "sleepHours": 7.4,
+      "activitySteps": 7600
+    }
+  },
+  "scenarios": {
+    "priya-shah": "balanced",
+    "aman-mehta": "work-stress",
+    "riya-patel": "balanced",
+    "kabir-shah": "poor-sleep"
+  },
+  "moods": {
+    "priya-shah": "energised",
+    "aman-mehta": "stressed",
+    "riya-patel": "calm",
+    "kabir-shah": "neutral"
+  },
+  "appointments": [
+    {
+      "id": "appt-1789120090948",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T06:30:00.000Z",
+      "status": "scheduled",
+      "reason": "Wellness consultation",
+      "videoRoomId": "mindsync-priya-shah-appt-1789120090948"
+    },
+    {
+      "id": "appt-1789109671390",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T05:00:00.000Z",
+      "status": "scheduled",
+      "reason": "Wellness consultation",
+      "videoRoomId": "mindsync-priya-shah-appt-1789109671390"
+    },
+    {
+      "id": "appt-1789109667362",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T05:00:00.000Z",
+      "status": "scheduled",
+      "reason": "Wellness consultation",
+      "videoRoomId": "mindsync-priya-shah-appt-1789109667362"
+    },
+    {
+      "id": "appt-1789108499747",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T06:30:00.000Z",
+      "status": "scheduled",
+      "reason": "Wellness consultation",
+      "videoRoomId": "mindsync-priya-shah-appt-1789108499747"
+    },
+    {
+      "id": "appt-1789108498059",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T05:00:00.000Z",
+      "status": "scheduled",
+      "reason": "Wellness consultation",
+      "videoRoomId": "mindsync-priya-shah-appt-1789108498059"
+    },
+    {
+      "id": "appt-1789108496347",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T11:00:00.000Z",
+      "status": "scheduled",
+      "reason": "Wellness consultation",
+      "videoRoomId": "mindsync-priya-shah-appt-1789108496347"
+    },
+    {
+      "id": "appt-1789108494151",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T11:00:00.000Z",
+      "status": "scheduled",
+      "reason": "Wellness consultation",
+      "videoRoomId": "mindsync-priya-shah-appt-1789108494151"
+    },
+    {
+      "id": "appt-1789108493750",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T06:30:00.000Z",
+      "status": "scheduled",
+      "reason": "Wellness consultation",
+      "videoRoomId": "mindsync-priya-shah-appt-1789108493750"
+    },
+    {
+      "id": "appt-demo-1",
+      "patientId": "priya-shah",
+      "doctorId": "dr-rahul",
+      "doctorName": "Dr. Rahul Mehta",
+      "startsAt": "2026-09-11T06:31:52.070Z",
+      "status": "ready",
+      "reason": "Wellness pattern review",
+      "videoRoomId": "mindsync-priya-shah-demo"
+    }
+  ],
+  "notes": [],
+  "alerts": [
+    {
+      "id": "alert-demo-1",
+      "patientId": "priya-shah",
+      "level": "elevated",
+      "title": "Pattern needs review",
+      "body": "Several recent signals moved away from Priya’s personal baseline.",
+      "reviewed": true,
+      "createdAt": "2026-09-11T05:31:52.070Z"
+    }
+  ],
+  "updatedAt": "2026-09-11T10:23:07.308Z"
+}

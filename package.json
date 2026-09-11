@@ -1,0 +1,17 @@
+{
+  "name": "wellness-platform",
+  "private": true,
+  "version": "0.2.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "npm run start -w @wellness/mobile",
+    "web": "npm run dev -w @wellness/web",
+    "typecheck": "npm run typecheck -ws --if-present"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
