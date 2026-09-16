@@ -353,7 +353,7 @@ wellness-platform/
 
 # Important safety boundary
 
-This prototype must be presented as:
+This is a prototype :
 
 **mental wellness monitoring + early pattern recognition + support routing**
 
